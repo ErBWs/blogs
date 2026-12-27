@@ -46,7 +46,7 @@ export default defineConfig({
       {
         text: '关于',
         items: [
-          { text: 'HM Symbol', link: 'https://erbws.github.io/hm-symbol' },
+          { text: 'HM Symbol', link: 'https://hm-symbol.erbws.cn' },
         ]
       }
     ],
